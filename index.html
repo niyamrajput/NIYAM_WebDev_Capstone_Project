@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Spiciie – Spice up your cravings</title>
+  <meta name="description" content="Spiciie is a food delivery app that brings hot, fresh and flavourful food from the best local restaurants.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <!-- ===== HEADER ===== -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#home" class="logo" aria-label="Spiciie home">Spici<span>i</span>e<em aria-hidden="true">🌶️</em></a>
+      <nav aria-label="Primary navigation">
+        <ul class="nav-links">
+          <li><a href="#menu">Menu</a></li>
+          <li><a href="#restaurants">Restaurants</a></li>
+          <li><a href="#how">How it works</a></li>
+          <li><a href="#reviews">Reviews</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="header-actions">
+        <a href="#contact" class="btn btn-ghost">Log in</a>
+        <a href="#contact" class="btn btn-chili">Get the app</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- ===== HERO ===== -->
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Hot • Fresh • Fast</p>
+          <h1>Spice up your <span class="highlight">cravings.</span></h1>
+          <p class="lead">From street-style chaat to wood-fired pizza, Spiciie brings your favourite local restaurants to your doorstep in minutes.</p>
+
+          <form class="search-pill" action="#" method="get" aria-label="Find food near you">
+            <div class="pill-field">
+              <label for="location">Delivery location</label>
+              <input type="text" id="location" name="location" placeholder="e.g. Najafgarh, Delhi" required>
+            </div>
+            <div class="pill-field">
+              <label for="craving">I'm craving</label>
+              <select id="craving" name="craving">
+                <option>Anything tasty</option>
+                <option>Pizza</option>
+                <option>Burgers</option>
+                <option>Indian</option>
+                <option>Desserts</option>
+              </select>
+            </div>
+            <button type="submit" class="btn btn-chili">Find food</button>
+          </form>
+
+          <ul class="stats">
+            <li><strong>30 min</strong><span>Avg. delivery</span></li>
+            <li><strong>500+</strong><span>Restaurants</span></li>
+            <li><strong>4.8★</strong><span>User rating</span></li>
+          </ul>
+        </div>
+
+        <div class="hero-art">
+          <img src="images/hero.jpg" alt="A spread of colourful, freshly cooked dishes served hot">
+        </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== MENU WITH CATEGORY FILTERS (CSS only) ===== -->
+    <section class="section" id="menu">
+      <div class="container">
+        <header class="section-head">
+          <p class="eyebrow">Featured menu</p>
+          <h2>Today's hottest picks</h2>
+        </header>
+
+        <div class="menu-filter">
+          <input type="radio" name="category" id="cat-all" class="sr-only" checked>
+          <input type="radio" name="category" id="cat-pizza" class="sr-only">
+          <input type="radio" name="category" id="cat-burger" class="sr-only">
+          <input type="radio" name="category" id="cat-indian" class="sr-only">
+          <input type="radio" name="category" id="cat-dessert" class="sr-only">
+
+          <div class="tab-labels" role="group" aria-label="Filter dishes by category">
+            <label for="cat-all">All</label>
+            <label for="cat-pizza">🍕 Pizza</label>
+            <label for="cat-burger">🍔 Burgers</label>
+            <label for="cat-indian">🍛 Indian</label>
+            <label for="cat-dessert">🍰 Desserts</label>
+          </div>
+
+          <div class="menu-grid">
+            <article class="dish" data-cat="pizza">
+              <img src="images/margherita-pizza.jpg" alt="Wood-fired margherita pizza with basil">
+              <div class="dish-body">
+                <span class="tag">Bestseller</span>
+                <h3>Margherita Pizza</h3>
+                <p>Fresh mozzarella, basil and tangy tomato sauce.</p>
+                <div class="dish-foot"><strong>₹299</strong><button type="button" class="btn btn-add">Add +</button></div>
+              </div>
+            </article>
+
+            <article class="dish" data-cat="pizza">
+              <img src="images/farmhouse-pizza.jpg" alt="Farmhouse pizza loaded with vegetables">
+              <div class="dish-body">
+                <span class="tag">Veg</span>
+                <h3>Farmhouse Pizza</h3>
+                <p>Capsicum, onion, mushroom and sweet corn.</p>
+                <div class="dish-foot"><strong>₹349</strong><button type="button" class="btn btn-add">Add +</button></div>
+              </div>
+            </article>
+
+            <article class="dish" data-cat="burger">
+              <img src="images/classic-burger.jpg" alt="Classic cheeseburger with lettuce and tomato">
+              <div class="dish-body">
+                <span class="tag">Popular</span>
+                <h3>Classic Cheese Burger</h3>
+                <p>Juicy patty, melted cheese and crunchy lettuce.</p>
+                <div class="dish-foot"><strong>₹179</strong><button type="button" class="btn btn-add">Add +</button></div>
+              </div>
+            </article>
+
+            <article class="dish" data-cat="burger">
+              <img src="images/crispy-chicken-burger.jpg" alt="Crispy fried chicken burger">
+              <div class="dish-body">
+                <span class="tag hot">Spicy</span>
+                <h3>Crispy Chicken Burger</h3>
+                <p>Crunchy fried chicken with fiery mayo.</p>
+                <div class="dish-foot"><strong>₹219</strong><button type="button" class="btn btn-add">Add +</button></div>
+              </div>
+            </article>
+
+            <article class="dish" data-cat="indian">
+              <img src="images/hyderabadi-biryani.jpg" alt="Steaming plate of Hyderabadi biryani">
+              <div class="dish-body">
+                <span class="tag hot">Spicy</span>
+                <h3>Hyderabadi Biryani</h3>
+                <p>Slow-cooked basmati rice layered with aromatic masala.</p>
+                <div class="dish-foot"><strong>₹329</strong><button type="button" class="btn btn-add">Add +</button></div>
+              </div>
+            </article>
+
+            <article class="dish" data-cat="indian">
+              <img src="images/butter-paneer.jpg" alt="Creamy butter paneer curry with naan">
+              <div class="dish-body">
+                <span class="tag">Veg</span>
+                <h3>Butter Paneer Masala</h3>
+                <p>Soft paneer cubes in a rich, creamy tomato gravy.</p>
+                <div class="dish-foot"><strong>₹259</strong><button type="button" class="btn btn-add">Add +</button></div>
+              </div>
+            </article>
+
+            <article class="dish" data-cat="dessert">
+              <img src="images/chocolate-lava.jpg" alt="Chocolate lava cake with molten centre">
+              <div class="dish-body">
+                <span class="tag">Sweet</span>
+                <h3>Chocolate Lava Cake</h3>
+                <p>Warm cake with a gooey molten chocolate centre.</p>
+                <div class="dish-foot"><strong>₹149</strong><button type="button" class="btn btn-add">Add +</button></div>
+              </div>
+            </article>
+
+            <article class="dish" data-cat="dessert">
+              <img src="images/gulab-jamun.jpg" alt="Bowl of golden gulab jamun in sugar syrup">
+              <div class="dish-body">
+                <span class="tag">Veg</span>
+                <h3>Gulab Jamun (4 pcs)</h3>
+                <p>Soft, syrupy milk dumplings served warm.</p>
+                <div class="dish-foot"><strong>₹99</strong><button type="button" class="btn btn-add">Add +</button></div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== OFFER BANNER ===== -->
+    <aside class="offer" aria-label="Special offer">
+      <div class="container offer-inner">
+        <div>
+          <p class="eyebrow light">Limited time</p>
+          <h2>Flat 30% OFF on your first order</h2>
+          <p>Plus free delivery on orders above ₹499. Use the code at checkout.</p>
+        </div>
+        <div class="coupon" aria-label="Coupon code SPICY30">SPICY30</div>
+      </div>
+    </aside>
+
+    <!-- ===== RESTAURANTS ===== -->
+    <section class="section" id="restaurants">
+      <div class="container">
+        <header class="section-head">
+          <p class="eyebrow">Top rated</p>
+          <h2>Restaurants near you</h2>
+        </header>
+        <div class="rest-grid">
+          <article class="rest-card">
+            <img src="images/rest-tandoor.jpg" alt="Warm interior of Tandoor Tales restaurant">
+            <div>
+              <h3>Tandoor Tales</h3>
+              <p class="muted">North Indian • Mughlai</p>
+              <ul class="meta">
+                <li>★ 4.8</li>
+                <li>25–30 min</li>
+                <li>₹300 for two</li>
+              </ul>
+            </div>
+          </article>
+          <article class="rest-card">
+            <img src="images/rest-burger.jpg" alt="Burger Shack counter with fresh burgers">
+            <div>
+              <h3>The Burger Shack</h3>
+              <p class="muted">Burgers • Fast Food</p>
+              <ul class="meta">
+                <li>★ 4.6</li>
+                <li>20–25 min</li>
+                <li>₹250 for two</li>
+              </ul>
+            </div>
+          </article>
+          <article class="rest-card">
+            <img src="images/rest-napoli.jpg" alt="Napoli Oven pizzeria with a wood-fired oven">
+            <div>
+              <h3>Napoli Oven</h3>
+              <p class="muted">Pizza • Italian</p>
+              <ul class="meta">
+                <li>★ 4.7</li>
+                <li>30–35 min</li>
+                <li>₹450 for two</li>
+              </ul>
+            </div>
+          </article>
+          <article class="rest-card">
+            <img src="images/rest-sweet.jpg" alt="Sweet Tooth dessert shop with colourful sweets">
+            <div>
+              <h3>Sweet Tooth</h3>
+              <p class="muted">Desserts • Bakery</p>
+              <ul class="meta">
+                <li>★ 4.5</li>
+                <li>15–20 min</li>
+                <li>₹200 for two</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== HOW IT WORKS ===== -->
+    <section class="section section-tint" id="how">
+      <div class="container">
+        <header class="section-head center">
+          <p class="eyebrow">Simple as 1-2-3</p>
+          <h2>How Spiciie works</h2>
+        </header>
+        <ol class="steps">
+          <li>
+            <span class="step-icon" aria-hidden="true">📍</span>
+            <h3>Choose your location</h3>
+            <p>Tell us where you are and see restaurants that deliver to you.</p>
+          </li>
+          <li>
+            <span class="step-icon" aria-hidden="true">🍽️</span>
+            <h3>Pick your favourites</h3>
+            <p>Browse the menu, add dishes to your cart and pay securely.</p>
+          </li>
+          <li>
+            <span class="step-icon" aria-hidden="true">🛵</span>
+            <h3>Enjoy it hot</h3>
+            <p>Track your rider live and eat while it's still steaming.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ===== REVIEWS ===== -->
+    <section class="section" id="reviews">
+      <div class="container">
+        <header class="section-head">
+          <p class="eyebrow">Happy customers</p>
+          <h2>What foodies say about Spiciie</h2>
+        </header>
+        <div class="review-grid">
+          <article class="review">
+            <p class="stars" aria-label="5 out of 5 stars">★★★★★</p>
+            <blockquote>“Delivery was super quick and the biryani was still piping hot. Spiciie is my go-to app now!”</blockquote>
+            <footer class="reviewer">
+              <img src="images/user1.jpg" alt="Portrait of Ananya K.">
+              <div><strong>Ananya K.</strong><small>Delhi</small></div>
+            </footer>
+          </article>
+          <article class="review">
+            <p class="stars" aria-label="5 out of 5 stars">★★★★★</p>
+            <blockquote>“Loved the offers and the huge choice of restaurants. Ordering takes less than a minute.”</blockquote>
+            <footer class="reviewer">
+              <img src="images/user2.jpg" alt="Portrait of Rohan M.">
+              <div><strong>Rohan M.</strong><small>Gurugram</small></div>
+            </footer>
+          </article>
+          <article class="review">
+            <p class="stars" aria-label="5 out of 5 stars">★★★★★</p>
+            <blockquote>“Clean design, easy to use and the support team solved my issue within minutes.”</blockquote>
+            <footer class="reviewer">
+              <img src="images/user3.jpg" alt="Portrait of Priya S.">
+              <div><strong>Priya S.</strong><small>Noida</small></div>
+            </footer>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== FAQ ===== -->
+    <section class="section section-tint" id="faq">
+      <div class="container narrow">
+        <header class="section-head center">
+          <p class="eyebrow">Got questions?</p>
+          <h2>Frequently asked</h2>
+        </header>
+        <details class="faq-item">
+          <summary>How long does delivery take?</summary>
+          <p>Most orders arrive in 30–45 minutes, depending on your location and the restaurant.</p>
+        </details>
+        <details class="faq-item">
+          <summary>Can I track my order live?</summary>
+          <p>Yes. Once your rider picks up the order you can follow them on the map in real time.</p>
+        </details>
+        <details class="faq-item">
+          <summary>Which payment methods do you accept?</summary>
+          <p>UPI, debit and credit cards, net banking, wallets and cash on delivery.</p>
+        </details>
+      </div>
+    </section>
+
+    <!-- ===== CONTACT ===== -->
+    <section class="section" id="contact">
+      <div class="container narrow">
+        <header class="section-head center">
+          <p class="eyebrow">We'd love to hear from you</p>
+          <h2>Contact Spiciie</h2>
+        </header>
+        <form class="contact-form" action="#" method="post">
+          <div class="field">
+            <label for="name">Full name</label>
+            <input type="text" id="name" name="name" placeholder="Your name" required>
+          </div>
+          <div class="field">
+            <label for="email">Email address</label>
+            <input type="email" id="email" name="email" placeholder="you@example.com" required>
+          </div>
+          <div class="field">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="4" placeholder="Tell us how we can help" required></textarea>
+          </div>
+          <button type="submit" class="btn btn-chili btn-lg">Send message</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a href="#home" class="logo light" aria-label="Spiciie home">Spici<span>i</span>e<em aria-hidden="true">🌶️</em></a>
+        <p class="footer-note">Hot, fresh and flavourful food delivered fast.</p>
+      </div>
+      <nav aria-label="Footer navigation">
+        <h2>Explore</h2>
+        <ul>
+          <li><a href="#menu">Menu</a></li>
+          <li><a href="#restaurants">Restaurants</a></li>
+          <li><a href="#how">How it works</a></li>
+          <li><a href="#faq">FAQ</a></li>
+        </ul>
+      </nav>
+      <div>
+        <h2>Get in touch</h2>
+        <ul>
+          <li><a href="mailto:hello@spiciie.com">hello@spiciie.com</a></li>
+          <li><a href="tel:+911234567890">+91 12345 67890</a></li>
+        </ul>
+        <div class="social">
+          <a href="#" aria-label="Facebook">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true"><path d="M13.5 22v-8h2.7l.4-3.2h-3.1V8.8c0-.9.3-1.5 1.6-1.5h1.7V4.4c-.3 0-1.3-.1-2.4-.1-2.4 0-4 1.5-4 4.1v2.4H7.7V14h2.7v8h3.1z"/></svg>
+          </a>
+          <a href="#" aria-label="Instagram">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>
+          </a>
+          <a href="#" aria-label="Twitter">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true"><path d="M22 5.9c-.7.3-1.5.5-2.4.6.9-.5 1.5-1.3 1.8-2.3-.8.5-1.7.8-2.6 1a4.1 4.1 0 0 0-7 3.7C8.4 8.7 5.4 7.1 3.4 4.6c-1.1 1.9-.5 4.3 1.3 5.5-.7 0-1.3-.2-1.9-.5 0 2 1.4 3.7 3.3 4.1-.6.2-1.2.2-1.9.1.5 1.6 2 2.8 3.8 2.9A8.2 8.2 0 0 1 2 18.5 11.6 11.6 0 0 0 8.3 20.3c7.5 0 11.7-6.3 11.4-12 .8-.6 1.5-1.3 2.3-2.4z"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+    <p class="copyright">&copy; 2026 Spiciie. All rights reserved.</p>
+  </footer>
+</body>
+</html>
